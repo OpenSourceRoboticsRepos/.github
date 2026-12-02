@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Open Source Robotics Repos logo: a gear holding code brackets, with a fork badge" width="160"></p>
+
 # Open Source Robotics Repos
 
 Copies of the source code that robotics researchers released with their papers, collected by a
