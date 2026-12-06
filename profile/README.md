@@ -5,7 +5,8 @@ survey of **ICRA, IROS and T-RO 2015–2026** and **RA-L 2016–2026**: 3,444 pa
 the code is, or will be, available, and 546 more whose project page links it.
 
 - 🔎 **Browse the papers:** https://opensourceroboticsrepos.github.io/ — search and filter by venue,
-  year, where the code link was found, and what each repository needs (Docker, ROS, pixi).
+  year, where the code link was found, what each repository needs (Docker, ROS, pixi) and whether
+  it was replicated in Docker.
 - ⚙️ **How it was made:** [osrr-workflow](https://github.com/OpenSourceRoboticsRepos/osrr-workflow) —
   the scripts, the hand-checked link lists and the results.
 
@@ -25,6 +26,24 @@ Copies exist so the code stays reachable for anyone reproducing these papers, ev
 moves or disappears. Most links come from the papers themselves (abstract, project website or the
 paper's PDF); a smaller set, marked as such in the browser, was found by searching GitHub for the
 paper's title and authors and checked by hand.
+
+## Docker replications
+
+Since December 2026 the copies are also being rebuilt and run: each repository gets a Dockerfile and
+a headless demo of the paper's method, without changing the original files. So far 250 repositories
+(256 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
+
+- ✅ **145 papers replicated:** the demo built and ran with the expected output.
+- 🟡 **89 partly replicated:** the code builds, but only part of it could be verified.
+- ⛔ **14 not replicable** (Unity or HoloLens projects, web pages instead of code, missing data), and
+  8 skipped because their main content is neural-network training.
+
+Most repositories needed at least one fix: dependencies that are no longer available, expired
+package keys, hard-coded paths. In each copy, the branch **`osrr-replication`** holds the Dockerfile,
+the demo and the replication log (`docker/REPLICATION_LOG.md`), and 134 of the built images are
+published as [packages of this organization](https://github.com/orgs/OpenSourceRoboticsRepos/packages).
+The [paper browser](https://opensourceroboticsrepos.github.io/) shows each paper's status, with a
+link to its log.
 
 ## Requests
 
