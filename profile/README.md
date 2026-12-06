@@ -1,8 +1,8 @@
 # Open Source Robotics Repos
 
 Copies of the source code that robotics researchers released with their papers, collected by a
-survey of **ICRA and IROS 2015–2026** and **RA-L 2016–2026**: 3,344 papers whose abstract says the
-code is, or will be, available, and 544 more whose project page links it.
+survey of **ICRA, IROS and T-RO 2015–2026** and **RA-L 2016–2026**: 3,444 papers whose abstract says
+the code is, or will be, available, and 546 more whose project page links it.
 
 - 🔎 **Browse the papers:** https://opensourceroboticsrepos.github.io/ — search and filter by venue,
   year, where the code link was found, and what each repository needs (Docker, ROS, pixi).
@@ -11,7 +11,7 @@ code is, or will be, available, and 544 more whose project page links it.
 
 ## The repositories here
 
-About 2,900 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
+About 3,000 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
 original (`github.com/<owner>/<repo>`):
 
 - **Forks** of the original GitHub repositories, and **mirrors** (all branches and tags) of openly
