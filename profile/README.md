@@ -31,17 +31,17 @@ paper's title and authors and checked by hand.
 ## Docker replications
 
 Since December 2026 the copies are also being rebuilt and run: each repository gets a Dockerfile and
-a headless demo of the paper's method, without changing the original files. So far 250 repositories
-(256 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
+a headless demo of the paper's method, without changing the original files. So far 387 repositories
+(395 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
 
-- ✅ **145 papers replicated:** the demo built and ran with the expected output.
-- 🟡 **89 partly replicated:** the code builds, but only part of it could be verified.
-- ⛔ **14 not replicable** (Unity or HoloLens projects, web pages instead of code, missing data), and
-  8 skipped because their main content is neural-network training.
+- ✅ **188 papers replicated:** the demo built and ran with the expected output.
+- 🟡 **154 partly replicated:** the code builds, but only part of it could be verified.
+- ⛔ **31 not replicable** (Unity or HoloLens projects, web pages instead of code, missing data), and
+  22 skipped because their main content is neural-network training.
 
 Most repositories needed at least one fix: dependencies that are no longer available, expired
 package keys, hard-coded paths. In each copy, the branch **`osrr-replication`** holds the Dockerfile,
-the demo and the replication log (`docker/REPLICATION_LOG.md`), and 134 of the built images are
+the demo and the replication log (`docker/REPLICATION_LOG.md`), and 182 of the built images are
 published as [packages of this organization](https://github.com/orgs/OpenSourceRoboticsRepos/packages).
 The [paper browser](https://opensourceroboticsrepos.github.io/) shows each paper's status, with a
 link to its log.
