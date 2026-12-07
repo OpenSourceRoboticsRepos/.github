@@ -11,6 +11,11 @@ is, or will be, available, and 546 more whose project page links it.
 - ⚙️ **How it was made:** [osrr-workflow](https://github.com/OpenSourceRoboticsRepos/osrr-workflow) —
   the scripts, the hand-checked link lists and the results.
 
+![Share of each year's papers whose abstract mentions code, by venue, 2015–2026](https://raw.githubusercontent.com/OpenSourceRoboticsRepos/osrr-workflow/main/summary_2015_2026_chart.svg)
+
+The share of papers whose abstract mentions code rose to about 20% at ICRA and IROS by 2026; the
+journals stay far lower.
+
 ## The repositories here
 
 About 3,150 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
