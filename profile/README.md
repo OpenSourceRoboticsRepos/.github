@@ -36,7 +36,7 @@ a headless demo of the paper's method, without changing the original files. So f
 
 - ✅ **188 papers replicated:** the demo built and ran with the expected output.
 - 🟡 **154 partly replicated:** the code builds, but only part of it could be verified.
-- ⛔ **31 not replicable** (Unity or HoloLens projects, web pages instead of code, missing data), and
+- ⛔ **31 not replicable** (Unity or HoloLens projects, hardware-only releases, web pages instead of code, missing data), and
   22 skipped because their main content is neural-network training.
 
 Most repositories needed at least one fix: dependencies that are no longer available, expired
