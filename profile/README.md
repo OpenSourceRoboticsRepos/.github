@@ -10,6 +10,9 @@ is, or will be, available, and 546 more whose project page links it.
   it was replicated in Docker.
 - ⚙️ **How it was made:** [osrr-workflow](https://github.com/OpenSourceRoboticsRepos/osrr-workflow) —
   the scripts, the hand-checked link lists and the results.
+- 📦 **Cite it:** archived on Zenodo,
+  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945690.svg)](https://doi.org/10.5281/zenodo.24945690)
+  (this DOI always points to the latest version; each version also has its own).
 
 ![Share of each year's papers whose abstract mentions code, by venue, 2015–2026](https://raw.githubusercontent.com/OpenSourceRoboticsRepos/osrr-workflow/main/summary_2015_2026_chart.svg)
 
