@@ -3,7 +3,8 @@
 Copies of the source code that robotics researchers released with their papers, collected by a
 survey of **ICRA, IROS, T-RO and the RA Magazine 2015–2026** and **RA-L 2016–2026**: 3,471 papers
 whose abstract (or, for the RA Magazine's reproducible R-articles, the paper itself) says the code
-is, or will be, available, and 546 more whose project page links it.
+is, or will be, available, 546 more whose project page links it, and 23 from ICRA 2017 whose code
+was listed in an earlier study (*Try to Start It!*, RA-L 2019).
 
 - 🔎 **Browse the papers:** https://opensourceroboticsrepos.github.io/ — search and filter by venue,
   year, where the code link was found, what each repository needs (Docker, ROS, pixi) and whether
@@ -21,7 +22,7 @@ journals stay far lower.
 
 ## The repositories here
 
-About 3,150 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
+About 3,180 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
 original (`github.com/<owner>/<repo>`):
 
 - **Forks** of the original GitHub repositories, and **mirrors** (all branches and tags) of openly
@@ -39,17 +40,17 @@ paper's title and authors and checked by hand.
 ## Docker replications
 
 Since December 2026 the copies are also being rebuilt and run: each repository gets a Dockerfile and
-a headless demo of the paper's method, without changing the original files. So far 387 repositories
-(395 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
+a headless demo of the paper's method, without changing the original files. So far 405 repositories
+(413 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
 
-- ✅ **188 papers replicated:** the demo built and ran with the expected output.
-- 🟡 **154 partly replicated:** the code builds, but only part of it could be verified.
+- ✅ **191 papers replicated:** the demo built and ran with the expected output.
+- 🟡 **169 partly replicated:** the code builds, but only part of it could be verified.
 - ⛔ **31 not replicable** (Unity or HoloLens projects, hardware-only releases, web pages instead of code, missing data), and
   22 skipped because their main content is neural-network training.
 
 Most repositories needed at least one fix: dependencies that are no longer available, expired
 package keys, hard-coded paths. In each copy, the branch **`osrr-replication`** holds the Dockerfile,
-the demo and the replication log (`docker/REPLICATION_LOG.md`), and 182 of the built images are
+the demo and the replication log (`docker/REPLICATION_LOG.md`), and 185 of the built images are
 published as [packages of this organization](https://github.com/orgs/OpenSourceRoboticsRepos/packages).
 The [paper browser](https://opensourceroboticsrepos.github.io/) shows each paper's status, with a
 link to its log.
