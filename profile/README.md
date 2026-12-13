@@ -25,7 +25,7 @@ with a repository rose to about 24% at ICRA and 21% at IROS by 2025; the journal
 
 ## The repositories here
 
-About 3,700 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
+About 3,730 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
 original (`github.com/<owner>/<repo>`):
 
 - **Forks** of the original GitHub repositories, and **mirrors** (all branches and tags) of openly
@@ -43,17 +43,17 @@ paper's title and authors and checked by hand.
 ## Docker replications
 
 Since December 2026 the copies are also being rebuilt and run: each repository gets a Dockerfile and
-a headless demo of the paper's method, without changing the original files. So far 427 repositories
-(435 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
+a headless demo of the paper's method, without changing the original files. So far 541 repositories
+(553 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
 
-- ✅ **195 papers replicated:** the demo built and ran with the expected output.
-- 🟡 **187 partly replicated:** the code builds, but only part of it could be verified.
-- ⛔ **31 not replicable** (Unity or HoloLens projects, hardware-only releases, web pages instead of code, missing data), and
-  22 skipped because their main content is neural-network training.
+- ✅ **247 papers replicated:** the demo built and ran with the expected output.
+- 🟡 **263 partly replicated:** the code builds, but only part of it could be verified.
+- ⛔ **38 not replicable** (Unity or HoloLens projects, hardware-only releases, web pages instead of code, missing data), and
+  5 skipped because their main content is neural-network training.
 
 Most repositories needed at least one fix: dependencies that are no longer available, expired
 package keys, hard-coded paths. In each copy, the branch **`osrr-replication`** holds the Dockerfile,
-the demo and the replication log (`docker/REPLICATION_LOG.md`), and 189 of the built images are
+the demo and the replication log (`docker/REPLICATION_LOG.md`), and 240 of the built images are
 published as [packages of this organization](https://github.com/orgs/OpenSourceRoboticsRepos/packages).
 The [paper browser](https://opensourceroboticsrepos.github.io/) shows each paper's status, with a
 link to its log.
