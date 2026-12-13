@@ -20,7 +20,8 @@ full text (arXiv version) links it.
 
 Repositories were found for 4,139 papers (4,085 distinct repositories): linked in the abstract, on
 a project page, in the paper or its arXiv version, or found by a GitHub search. The share of papers
-with a repository rose to about 24% at ICRA and 21% at IROS by 2025; the journals stay lower.
+with a repository rose to about 24% at ICRA and 21% at IROS by 2025; the journals stay lower. The
+2026 conference points are early snapshots: some of their code was not yet released when checked.
 
 ## The repositories here
 
