@@ -25,7 +25,7 @@ with a repository rose to about 24% at ICRA and 21% at IROS by 2025; the journal
 
 ## The repositories here
 
-About 3,180 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
+About 3,700 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
 original (`github.com/<owner>/<repo>`):
 
 - **Forks** of the original GitHub repositories, and **mirrors** (all branches and tags) of openly
