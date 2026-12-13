@@ -16,10 +16,11 @@ full text (arXiv version) links it.
   [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945690.svg)](https://doi.org/10.5281/zenodo.24945690)
   (this DOI always points to the latest version; each version also has its own).
 
-![Share of each year's papers whose abstract mentions code, by venue, 2015–2026](https://raw.githubusercontent.com/OpenSourceRoboticsRepos/osrr-workflow/main/summary_2015_2026_chart.svg)
+![Share of each year's papers whose code repository was found, by venue, 2015–2026](https://raw.githubusercontent.com/OpenSourceRoboticsRepos/osrr-workflow/main/summary_2015_2026_chart_found.svg)
 
-The share of papers whose abstract mentions code rose to about 20% at ICRA and IROS by 2026; the
-journals stay far lower.
+Repositories were found for 4,139 papers (4,085 distinct repositories): linked in the abstract, on
+a project page, in the paper or its arXiv version, or found by a GitHub search. The share of papers
+with a repository rose to about 24% at ICRA and 21% at IROS by 2025; the journals stay lower.
 
 ## The repositories here
 
