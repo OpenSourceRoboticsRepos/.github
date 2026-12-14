@@ -44,13 +44,13 @@ paper's title and authors and checked by hand.
 ## Docker replications
 
 Since December 2026 the copies are also being rebuilt and run: each repository gets a Dockerfile and
-a headless demo of the paper's method, without changing the original files. So far 541 repositories
-(553 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
+a headless demo of the paper's method, without changing the original files. So far 577 repositories
+(588 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
 
-- ✅ **247 papers replicated:** the demo built and ran with the expected output.
-- 🟡 **263 partly replicated:** the code builds, but only part of it could be verified.
-- ⛔ **38 not replicable** (Unity or HoloLens projects, hardware-only releases, web pages instead of code, missing data), and
-  5 skipped because their main content is neural-network training.
+- ✅ **249 papers replicated:** the demo built and ran with the expected output.
+- 🟡 **292 partly replicated:** the code builds, but only part of it could be verified.
+- ⛔ **41 not replicable** (Unity or HoloLens projects, hardware-only releases, web pages instead of code, missing data), and
+  5 skipped because their main content is neural-network training; 1 failed.
 
 Most repositories needed at least one fix: dependencies that are no longer available, expired
 package keys, hard-coded paths. In each copy, the branch **`osrr-replication`** holds the Dockerfile,
