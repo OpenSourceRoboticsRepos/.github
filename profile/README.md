@@ -5,7 +5,7 @@ survey of **ICRA, IROS, T-RO and the RA Magazine 2015–2026** and **RA-L 2016�
 whose abstract (or, for the RA Magazine's reproducible R-articles, the paper itself) says the code
 is, or will be, available, 546 more whose project page links it, 23 from ICRA 2017 whose code
 was listed in an earlier study (*Try to Start It!*, RA-L 2019), 541 RA-L 2023–2026 papers whose
-full text (arXiv version) links it, and 159 more whose full text links it (8 ICRA 2017, 74 ICRA 2026,
+full text (arXiv version) links it, and 181 more whose full text links it (8 ICRA 2017, 96 ICRA 2026,
 77 IROS 2026).
 
 - 🔎 **Browse the papers:** https://opensourceroboticsrepos.github.io/ — search and filter by venue,
@@ -19,7 +19,7 @@ full text (arXiv version) links it, and 159 more whose full text links it (8 ICR
 
 ![Share of each year's papers whose code repository was found, by venue, 2015–2026](https://raw.githubusercontent.com/OpenSourceRoboticsRepos/osrr-workflow/main/summary_2015_2026_chart_found.svg)
 
-Repositories were found for 4,292 papers (4,238 distinct repositories): linked in the abstract, on
+Repositories were found for 4,313 papers (4,259 distinct repositories): linked in the abstract, on
 a project page, in the paper or its arXiv version, or found by a GitHub search. The share of papers
 with a repository rose to about 24% at ICRA and 21% at IROS by 2025; the journals stay lower. The
 2026 conference points are early snapshots: some of their code was not yet released when checked.
