@@ -1,12 +1,10 @@
 # Open Source Robotics Repos
 
 Copies of the source code that robotics researchers released with their papers, collected by a
-survey of **ICRA, IROS, T-RO and the RA Magazine 2015–2026** and **RA-L 2016–2026**: 3,470 papers
-whose abstract (or, for the RA Magazine's reproducible R-articles, the paper itself) says the code
-is, or will be, available, 546 more whose project page links it, 23 from ICRA 2017 whose code
-was listed in an earlier study (*Try to Start It!*, RA-L 2019), 541 RA-L 2023–2026 papers whose
-full text (arXiv version) links it, and 181 more whose full text links it (8 ICRA 2017, 96 ICRA 2026,
-77 IROS 2026).
+survey of all 44,277 papers of **ICRA, IROS, T-RO and the RA Magazine 2015–2026** and **RA-L
+2016–2026**: 9,232 papers mention code in their full text or metadata, and 6,472 of them link
+their own repository, in the abstract, on the project page, in the arXiv record or in the paper's
+full text (workflow 2.0, December 2026).
 
 - 🔎 **Browse the papers:** https://opensourceroboticsrepos.github.io/ — search and filter by venue,
   year, where the code link was found, what each repository needs (Docker, ROS, pixi) and whether
@@ -17,16 +15,15 @@ full text (arXiv version) links it, and 181 more whose full text links it (8 ICR
   [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945690.svg)](https://doi.org/10.5281/zenodo.24945690)
   (this DOI always points to the latest version; each version also has its own).
 
-![Share of each year's papers whose code repository was found, by venue, 2015–2026](https://raw.githubusercontent.com/OpenSourceRoboticsRepos/osrr-workflow/main/summary_2015_2026_chart_found.svg)
+![Share of each year's papers that link their own code repository, by venue, 2015–2026](https://raw.githubusercontent.com/OpenSourceRoboticsRepos/osrr-workflow/main/2.0/summary_2_0_chart.svg)
 
-Repositories were found for 4,312 papers (4,258 distinct repositories): linked in the abstract, on
-a project page, in the paper or its arXiv version, or found by a GitHub search. The share of papers
-with a repository rose to about 24% at ICRA and 21% at IROS by 2025; the journals stay lower. The
-2026 conference points are early snapshots: some of their code was not yet released when checked.
+The share of papers that link their code rose to about a third at ICRA (31.5%) and a quarter at
+IROS (23.6%) by 2025, and the journals follow (T-RO 27% in 2025, RA-L 18% in 2024). The 2026
+points are early snapshots: some code was not yet released when checked.
 
 ## The repositories here
 
-About 3,870 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
+About 6,700 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
 original (`github.com/<owner>/<repo>`):
 
 - **Forks** of the original GitHub repositories, and **mirrors** (all branches and tags) of openly
@@ -37,9 +34,8 @@ original (`github.com/<owner>/<repo>`):
   organization claims nothing over the code.
 
 Copies exist so the code stays reachable for anyone reproducing these papers, even if an original
-moves or disappears. Most links come from the papers themselves (abstract, project website or the
-paper's PDF); a smaller set, marked as such in the browser, was found by searching GitHub for the
-paper's title and authors and checked by hand.
+moves or disappears. Every link comes from the paper itself, its arXiv version or its project page,
+and was checked by hand. Some copies were made for an earlier version of the survey and remain here.
 
 ## Docker replications
 
