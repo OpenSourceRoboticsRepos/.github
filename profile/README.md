@@ -45,7 +45,7 @@ a headless demo of the paper's method, without changing the original files. So f
 deep-learning framework and, since mid-December, some that do:
 
 - ✅ **277 papers replicated:** the demo built and ran with the expected output (since 11 December
-  2026, only when the paper's own numbers were compared and are close).
+  2026, only when its numbers are close to the paper's or match the repository's own reference results).
 - 🟡 **647 partly replicated:** the code builds, but only part of it could be verified.
 - ⛔ **71 not replicable** (Unity or HoloLens projects, hardware-only releases, web pages instead of code, missing data), and
   10 skipped because their main content is neural-network training; 2 failed.
