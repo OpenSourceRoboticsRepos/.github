@@ -40,17 +40,19 @@ and was checked by hand. Some copies were made for an earlier version of the sur
 ## Docker replications
 
 Since December 2026 the copies are also being rebuilt and run: each repository gets a Dockerfile and
-a headless demo of the paper's method, without changing the original files. So far 576 repositories
-(587 papers) of ICRA, IROS and RA-L that use no deep-learning framework have been tried:
+a headless demo of the paper's method, without changing the original files. So far 999 repositories
+(1,007 papers of the survey) of ICRA, IROS and RA-L have been tried, first those that use no
+deep-learning framework and, since mid-December, some that do:
 
-- ✅ **248 papers replicated:** the demo built and ran with the expected output.
-- 🟡 **292 partly replicated:** the code builds, but only part of it could be verified.
-- ⛔ **41 not replicable** (Unity or HoloLens projects, hardware-only releases, web pages instead of code, missing data), and
-  5 skipped because their main content is neural-network training; 1 failed.
+- ✅ **277 papers replicated:** the demo built and ran with the expected output (since 11 December
+  2026, only when the paper's own numbers were compared and are close).
+- 🟡 **647 partly replicated:** the code builds, but only part of it could be verified.
+- ⛔ **71 not replicable** (Unity or HoloLens projects, hardware-only releases, web pages instead of code, missing data), and
+  10 skipped because their main content is neural-network training; 2 failed.
 
 Most repositories needed at least one fix: dependencies that are no longer available, expired
 package keys, hard-coded paths. In each copy, the branch **`osrr-replication`** holds the Dockerfile,
-the demo and the replication log (`docker/REPLICATION_LOG.md`), and 240 of the built images are
+the demo and the replication log (`docker/REPLICATION_LOG.md`), and 298 images are
 published as [packages of this organization](https://github.com/orgs/OpenSourceRoboticsRepos/packages).
 The [paper browser](https://opensourceroboticsrepos.github.io/) shows each paper's status, with a
 link to its log.
