@@ -2,8 +2,8 @@
 
 Copies of the source code that robotics researchers released with their papers, collected by a
 census of the 42,495 papers of **ICRA, IROS, RA-L, T-RO and the RA Magazine, 2016–2026**. A full-text
-search returns 8,002 papers that name a code host or a Google Sites page; 5,824 of them (13.7% of all
-papers) link their own repository, and for 5,233 it holds code today.
+search returns 8,020 papers that name a code host or a Google Sites page; 5,835 of them (13.7% of all
+papers) link their own repository, and for 5,244 it holds code today.
 
 - 🔎 **Browse the papers:** https://opensourceroboticsrepos.github.io/ — search and filter by venue,
   year, where the code link was found, the state and licence of the repository, and whether it was
@@ -16,13 +16,13 @@ papers) link their own repository, and for 5,233 it holds code today.
 
 ![Share of each year's papers that link their own code repository, by venue, 2016–2026](https://raw.githubusercontent.com/OpenSourceRoboticsRepos/osrr-workflow/main/3.0/summary_chart.svg)
 
-In 2025, 28.7% of ICRA papers, 21.9% of IROS papers, 21.8% of T-RO papers and 12.6% of RA-L papers link
+In 2025, 28.7% of ICRA papers, 21.9% of IROS papers, 22.3% of T-RO papers and 12.6% of RA-L papers link
 their code. The shares are lower bounds, since the full-text search misses links in first-page
 footnotes and, in some years, in all footnotes.
 
 ## The repositories here
 
-About 6,700 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
+About 6,800 repositories, each a copy of one paper's code, named **`<owner>__<repo>`** after the
 original (`github.com/<owner>/<repo>`):
 
 - **Forks** of the original GitHub repositories, and **mirrors** (all branches and tags) of openly
@@ -33,8 +33,8 @@ original (`github.com/<owner>/<repo>`):
   organization claims nothing over the code.
 
 Copies exist so the code stays reachable for anyone reproducing these papers, even if an original
-moves or disappears. 5,271 of the 5,725 repositories linked by the papers of the census have a copy here;
-the other copies were made for an earlier, broader version of the census and remain here.
+moves or disappears. 5,273 of the 5,736 repositories linked by the papers of the census have a copy here;
+the other copies were made for an earlier, broader version of the census, or were found by searching GitHub, and remain here.
 
 ## Docker replications
 
