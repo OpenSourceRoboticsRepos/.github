@@ -33,7 +33,7 @@ original (`github.com/<owner>/<repo>`):
   organization claims nothing over the code.
 
 Copies exist so the code stays reachable for anyone reproducing these papers, even if an original
-moves or disappears. 5,273 of the 5,736 repositories linked by the papers of the census have a copy here;
+moves or disappears. 5,282 of the 5,736 repositories linked by the papers of the census have a copy here;
 the other copies were made for an earlier, broader version of the census, or were found by searching GitHub, and remain here.
 
 ## Docker replications
